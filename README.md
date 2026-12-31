@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="mirzabenevis/assets/icon.png" alt="MirzaBenevis" width="96" />
+  <img src="mirzabenevis/assets/banner.jpg" alt="MirzaBenevis" width="100%" />
 </p>
 
 <h3 align="center">
