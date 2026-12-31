@@ -1,0 +1,7 @@
+# MirzaBenevis — Lean TinyASR-only dependencies (zero PyTorch, zero CTranslate2, zero CUDA)
+# Works out-of-the-box with bundled TinyASR (~38 MB) + Cloud API proofreading (optional).
+# To add optional Whisper / Givia support later, run: pip install -r requirements-cpu.txt
+PyQt5==5.15.11
+huggingface_hub>=0.26.0
+requests>=2.32.0
+psutil>=6.0.0

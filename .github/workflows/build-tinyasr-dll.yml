@@ -1,0 +1,26 @@
+name: Build tinyasr.dll (Windows x64)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-windows-dll:
+    runs-on: windows-latest
+    steps:
+      - name: Install Rust stable toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Clone dkaraush/tinyasr
+        run: git clone --depth 1 https://github.com/dkaraush/tinyasr.git tinyasr
+
+      - name: Build tinyasr.dll (c-api cdylib)
+        working-directory: tinyasr
+        run: cargo rustc --release --features c-api --crate-type cdylib
+
+      - name: Upload tinyasr.dll artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: tinyasr-windows-x64
+          path: |
+            tinyasr/target/release/tinyasr.dll
+            tinyasr/include/tinyasr.h

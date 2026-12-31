@@ -1,0 +1,23 @@
+# Python & virtual environments
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Local runtime binaries, bundled models, and PyInstaller build outputs
+bin/
+bundled_models/
+build/
+dist/
+*.zip
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+notes.txt

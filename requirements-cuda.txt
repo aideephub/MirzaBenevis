@@ -1,0 +1,5 @@
+# MirzaBenevis — NVIDIA CUDA Windows dependencies
+# Installs CUDA 12 runtime DLLs for CTranslate2 (faster-whisper) without full PyTorch.
+-r requirements-cpu.txt
+nvidia-cublas-cu12>=12.4.5.8
+nvidia-cudnn-cu12>=9.1.0.70

@@ -1,0 +1,42 @@
+name: Build MirzaBenevis (Windows x64)
+
+on:
+  push:
+    branches: [ "master", "main", "feat/*" ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install test deps
+        run: pip install pytest requests
+      - name: Run unit tests
+        run: PYTHONPATH=. pytest -v
+
+  build-windows:
+    needs: test
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        variant: [cpu, cuda]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build portable Windows zip (${{ matrix.variant }})
+        shell: pwsh
+        run: |
+          mkdir -Force bin
+          powershell -ExecutionPolicy Bypass -File packaging\build_windows.ps1 -Variant ${{ matrix.variant }}
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MirzaBenevis-win64-${{ matrix.variant }}
+          path: dist/MirzaBenevis-v*.zip

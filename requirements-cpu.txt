@@ -1,0 +1,9 @@
+# MirzaBenevis — CPU-only Windows / Cross-platform dependencies
+# Lean runtime: uses CTranslate2 via faster-whisper (no PyTorch bloat required).
+PyQt5==5.15.11
+faster-whisper>=1.1.0
+av>=11,<19
+huggingface_hub>=0.26.0
+requests>=2.32.0
+psutil>=6.0.0
+nvidia-ml-py>=12.560.30
