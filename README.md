@@ -27,19 +27,29 @@
 
 در این ویدیو مراحل باز کردن فایل زیپ، رد کردن هشدار اولیه ویندوز و تبدیل اولین فایل صوتی یا ویدیویی به زیرنویس و متن پاراگراف‌بندی‌شده را می‌بینید.
 
-<!-- VIDEO_1_HERE -->
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/413d684f-29be-426b-8e15-32ac3869419e" controls></video>
+</div>
+
+
 
 ### قسمت ۲: ویرایش هوشمند رایگان، واژه‌نامه اختصاصی و پردازش دسته‌ای
 
 در این ویدیو با دکمه «کپی برای AI ▾» جهت ویرایش رایگان در ChatGPT، Gemini و Claude، تعریف واژه‌نامه اختصاصی و تبدیل هم‌زمان چند فایل آشنا می‌شوید.
 
-<!-- VIDEO_2_HERE -->
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/30216fde-0958-4c3d-98a1-87cd627f98d9" controls></video>
+</div>
+
 
 ### قسمت ۳: حالت حرفه‌ای (اتصال به API، ویراستار محلی، Diff Viewer و افزودن مدل)
 
 در این ویدیو اتصال به سرویس‌های OpenRouter، DeepSeek و Ollama، مقایسه خط‌به‌خط تغییرات و افزودن مدل‌های اختیاری Whisper و Gemma را می‌بینید.
 
-<!-- VIDEO_3_HERE -->
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/c593e20d-d897-4106-8632-9e91fc71a360" controls></video>
+</div>
+
 
 ## طریقه نصب و اجرای سریع
 
