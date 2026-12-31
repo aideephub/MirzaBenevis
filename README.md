@@ -3,7 +3,7 @@
 </p>
 
 <h3 align="center">
-  <a href="https://github.com/aideephub/MirzaBenevis/releases/latest">دانلود مستقیم نسخه آماده ویندوز ۶۴ بیتی — v0.7.6 (حدود ۱۲۵ مگابایت)</a>
+  <a href="https://github.com/aideephub/MirzaBenevis/releases/download/v0.7.6/MirzaBenevis-v0.7.6-win64-lean.zip">دانلود مستقیم نسخه آماده ویندوز ۶۴ بیتی — v0.7.6 (حدود ۱۲۵ مگابایت)</a>
 </h3>
 
 <p align="center">
