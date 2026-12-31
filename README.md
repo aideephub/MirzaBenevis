@@ -2,13 +2,15 @@
   <img src="mirzabenevis/assets/icon.png" alt="MirzaBenevis" width="96" />
 </p>
 
+<h3 align="center">
+  <a href="https://github.com/aideephub/MirzaBenevis/releases/latest">دانلود مستقیم نسخه آماده ویندوز ۶۴ بیتی — v0.7.6 (حدود ۱۲۵ مگابایت)</a>
+</h3>
+
 <p align="center">
-  <a href="[https://github.com/aideephub/MirzaBenevis/releases/latest](https://github.com/aideephub/MirzaBenevis/releases/latest)">
-    <img src="[https://img.shields.io/badge/Download_Windows_x64-v0.7.6_(125_MB)-0D6E7A?style=for-the-badge](https://img.shields.io/badge/Download_Windows_x64-v0.7.6_(125_MB)-0D6E7A?style=for-the-badge)" alt="Download MirzaBenevis v0.7.6" />
-  </a>
-  <a href="LICENSE">
-    <img src="[https://img.shields.io/badge/License-GPL--3.0-157A54?style=for-the-badge](https://img.shields.io/badge/License-GPL--3.0-157A54?style=for-the-badge)" alt="GPL-3.0 License" />
-  </a>
+  <a href="https://github.com/aideephub/MirzaBenevis/releases/latest">Releases</a> ·
+  <a href="LICENSE">GPL-3.0 License</a> ·
+  <a href="https://eitaa.com/AIDEEP">کانال ایتا (AIDEEP)</a> ·
+  <a href="#english-overview">English</a>
 </p>
 
 # میرزا بنویس (MirzaBenevis)
